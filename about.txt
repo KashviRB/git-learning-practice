@@ -1,0 +1,3 @@
+This is my Git and GitHub practice project.
+
+I am learning Git commands step by step.
